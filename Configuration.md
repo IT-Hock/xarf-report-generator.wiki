@@ -1,3 +1,5 @@
+This page will explain every config setting in xarf-report-generator
+
 ## Reporter
 
 Basic Information about the entity that is reporting the incident.
