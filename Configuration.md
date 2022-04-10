@@ -127,10 +127,26 @@ The public IP Address of this server.
 
 Path on the disk to store XARF reports to.
 
-## Example config.json:
+## Example config.json
 
 ```
 {
+  "Reporter": {
+    "Organization": "Company Name",
+    "OrganizationEmail": "info@example.com",
+    "Domain": "example.com",
+    "ContactEmail": "contact@example.com",
+    "ContactName": "John Doe",
+    "ContactPhone": "+1 (555) 555-5555"
+  },
+  "EmailReport": {
+    "From": "John Doe <info@example.com>",
+    "Bcc": "John Doe <info@example.com>",
+    "Subject": "Test Report",
+    "ReportTemplate": "myTemplate.txt",
+    "AutoReport": false,
+    "ReportOutputPath": "EmailReport",
+  },
   "Email": {
     "SmtpServer": "smtp.example.com",
     "Port": 25,
@@ -145,7 +161,7 @@ Path on the disk to store XARF reports to.
     "Enabled": true,
     "IpBanLogFile": "logfile.txt"
   },
-  "MyIpAddress": "192.168.1.1",
+  "MyIpAddress": "255.255.255.255",
   "OutputPath": "xarf"
 }
 ```
