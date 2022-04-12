@@ -11,7 +11,11 @@ public class SampleCollector : IReportCollector
 {
     public IEnumerable<Report> GatherReports()
     {
-        return Array.Empty<Report>();
+        var reports = new List<Report>();
+        reports.Add(new Report(){
+                SourceIpAddress = "127.0.0.1",
+        });
+        return reports;
     }
 }
 ```
